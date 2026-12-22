@@ -41,11 +41,14 @@ Scale: 0 = no expectations, 25 = low, 50 = usual, 75 = high, 100 = the maximum f
 ```mermaid
 radar-beta
   title Target line
-  axis r["Reliable"], s["Secure"], m["Maintainable"], u["Usable"]
+  axis r["Reliable (80)"], s["Secure (75)"], m["Maintainable (70)"], u["Usable (50)"]
   curve t["Target"]{80, 75, 70, 50}
   min 0
   max 100
+  ticks 4
 ```
+
+The rings mark 25, 50, 75 and 100, from the inside out.
 
 ## Scenarios
 
