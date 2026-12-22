@@ -13,6 +13,6 @@ The application is a demo. All money, merchants, people and data in this repo ar
 
 Skills and tools for the coding agent live in [architecture-with-agents](https://github.com/mattes3/architecture-with-agents), not here.
 
-## Licence
+## License
 
 Copyright © 2026 Matthias Bohlen. All rights reserved. You may read this code, but not copy, modify or distribute it. See [LICENSE](LICENSE).
