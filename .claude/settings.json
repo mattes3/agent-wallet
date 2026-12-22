@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "mbohlen": {
+      "source": {
+        "source": "github",
+        "repo": "mattes3/architecture-with-agents"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "architecture-with-agents@mbohlen": true
+  }
+}
